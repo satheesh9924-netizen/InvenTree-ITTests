@@ -1,0 +1,12 @@
+.DS_Store
+*.pdf
+*.zip
+.env
+.env.demo
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+target/
+_to_delete/
+node_modules/
