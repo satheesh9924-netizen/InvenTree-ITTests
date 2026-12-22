@@ -10,3 +10,5 @@ __pycache__/
 target/
 _to_delete/
 node_modules/
+video/*.mov
+video/*.mp4
